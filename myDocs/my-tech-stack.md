@@ -1,0 +1,10 @@
+1. Solidity
+2. Truffle
+3. Genache
+4. web3.js
+5. Metamask
+6. IPFS
+7. HTML
+8. CSS
+9. NodeJS
+10. IPFS
